@@ -65,4 +65,6 @@ lang: zh-CN
 
 [进入蜜糖短剧剧库](https://mitanghoney.com/dramas?utm_source=github&utm_medium=referral&utm_campaign=mitang_short_drama&utm_content=playback_troubleshooting)，选择其他短剧测试播放是否正常。
 
+如果画面和声音正常，只有字幕显示或同步有问题，可参考[短剧字幕排查方法](short-drama-subtitle-guide.md)。
+
 [返回蜜糖短剧指南首页](../README.md)
