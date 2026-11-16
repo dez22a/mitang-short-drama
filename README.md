@@ -38,6 +38,7 @@ permalink: /
 
 | 你遇到的问题 | 阅读这篇 |
 | --- | --- |
+| 想知道短剧男主、女主是谁，或找同一演员的其他作品 | [短剧演员表查询与作品查找方法](docs/find-short-drama-actors.md) |
 | 不知道短剧名字，只有剧情片段 | [用台词、角色和剧情线索找剧](docs/find-short-drama-by-plot.md) |
 | 只有一张截图，不知道短剧叫什么 | [用截图识图、字幕与场景核对剧名](docs/find-short-drama-by-screenshot.md) |
 | 搜到“全集”，但不确定是不是完整正片 | [短剧全集、完结、合集与大结局的区别](docs/complete-short-drama-checklist.md) |
