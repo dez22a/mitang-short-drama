@@ -17,3 +17,4 @@ https://dez22a.github.io/mitang-short-drama/docs/short-drama-playback-troublesho
 https://dez22a.github.io/mitang-short-drama/docs/viewing-guide.html
 https://dez22a.github.io/mitang-short-drama/docs/short-drama-subtitle-guide.html
 https://dez22a.github.io/mitang-short-drama/docs/find-short-drama-actors.html
+https://dez22a.github.io/mitang-short-drama/docs/short-drama-version-matching.html

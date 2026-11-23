@@ -41,6 +41,7 @@ permalink: /
 | 想知道短剧男主、女主是谁，或找同一演员的其他作品 | [短剧演员表查询与作品查找方法](docs/find-short-drama-actors.md) |
 | 不知道短剧名字，只有剧情片段 | [用台词、角色和剧情线索找剧](docs/find-short-drama-by-plot.md) |
 | 只有一张截图，不知道短剧叫什么 | [用截图识图、字幕与场景核对剧名](docs/find-short-drama-by-screenshot.md) |
+| 搜到同名短剧，或换平台后集数对不上 | [核对短剧版本与跨平台续看位置](docs/short-drama-version-matching.md) |
 | 搜到“全集”，但不确定是不是完整正片 | [短剧全集、完结、合集与大结局的区别](docs/complete-short-drama-checklist.md) |
 | 想找免费短剧，但不清楚免费范围和平台是否可靠 | [免费短剧在哪里看：正规平台选择与避坑指南](docs/free-short-drama-guide.md) |
 | 面对热播榜、高分榜和完结榜，不知道怎么选 | [短剧排行榜怎么看：四类榜单选剧指南](docs/short-drama-ranking-guide.md) |
