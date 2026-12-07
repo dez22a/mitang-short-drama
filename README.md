@@ -39,6 +39,7 @@ permalink: /
 | 你遇到的问题 | 阅读这篇 |
 | --- | --- |
 | 想知道短剧男主、女主是谁，或找同一演员的其他作品 | [短剧演员表查询与作品查找方法](docs/find-short-drama-actors.md) |
+| 想知道短剧改编自哪部小说，或接着读原著 | [查原著书名、作者与对应阅读位置](docs/find-short-drama-original-novel.md) |
 | 不知道短剧名字，只有剧情片段 | [用台词、角色和剧情线索找剧](docs/find-short-drama-by-plot.md) |
 | 只有一张截图，不知道短剧叫什么 | [用截图识图、字幕与场景核对剧名](docs/find-short-drama-by-screenshot.md) |
 | 搜到同名短剧，或换平台后集数对不上 | [核对短剧版本与跨平台续看位置](docs/short-drama-version-matching.md) |

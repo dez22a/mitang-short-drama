@@ -45,6 +45,8 @@ lang: zh-CN
 
 即使作品相同，新平台的免费范围、已购权益和观看记录也要分别检查，不能假设会自动通用或同步。遇到剧情断层，再对照[全集与完结核对清单](complete-short-drama-checklist.md)，把剧名、集号和缺少衔接的位置反馈给平台。
 
+想进一步查故事出处，可以参考[短剧原著小说查找方法](find-short-drama-original-novel.md)，分别核对书名、作者和改编关联。
+
 ## 找到对应作品再开始追剧
 
 [浏览蜜糖短剧剧库](https://mitanghoney.com/dramas?utm_source=github&utm_medium=referral&utm_campaign=mitang_short_drama&utm_content=version_matching_guide)，选好候选作品后，先对照简介、人物和开篇情节。具体剧目、集数和观看范围以作品页面实际展示为准。
