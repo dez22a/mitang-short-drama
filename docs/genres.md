@@ -32,3 +32,5 @@ lang: zh-CN
 [浏览蜜糖短剧剧库](https://mitanghoney.com/dramas?utm_source=github&utm_medium=referral&utm_campaign=mitang_short_drama&utm_content=genres_guide)
 
 [继续阅读追剧指南](viewing-guide.md) · [返回首页](../README.md)
+
+想进一步比较画面形式，可以看[真人短剧、漫剧与 AI 短剧选剧指南](live-action-ai-manju-guide.md)。
