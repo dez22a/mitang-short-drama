@@ -53,6 +53,7 @@ permalink: /
 | 刚看过的短剧退出后找不到了 | [从观看记录、收藏和浏览历史找回短剧](docs/find-previously-watched-short-drama.md) |
 | 想知道一集多久、整部需要看多长时间 | [短剧单集时长、总集数与追完时间](docs/short-drama-episode-length-guide.md) |
 | 不知道试看、单集、金币和会员哪种合适 | [短剧观看方式与费用比较](docs/short-drama-watching-cost-guide.md) |
+| 短剧不能全屏、横屏有黑边或字幕被裁掉 | [全屏、屏幕旋转与画面比例排查](docs/short-drama-fullscreen-guide.md) |
 | 想把手机里的短剧投到电视上看 | [短剧投屏到电视的方法与排查](docs/short-drama-cast-to-tv-guide.md) |
 | 想知道看短剧耗多少流量、怎么省流量 | [手机流量用量估算与省流方法](docs/short-drama-mobile-data-guide.md) |
 | 遇到播放失败、卡顿、黑屏或没声音 | [短剧播放问题排查指南](docs/short-drama-playback-troubleshooting.md) |

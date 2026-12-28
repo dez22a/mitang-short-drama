@@ -51,6 +51,8 @@ lang: zh-CN
 
 先在手机上切换到下一集，确认开始播放后再连接电视。连续出现时，可退出播放页重新进入，并记录出问题的剧名、集数和设备型号反馈给平台。
 
+投屏后只有画面比例不合适、两侧有黑边或字幕被裁掉时，可继续看[全屏与画面比例排查指南](short-drama-fullscreen-guide.md)。
+
 ## 开始选剧
 
 [进入蜜糖短剧剧库](https://mitanghoney.com/dramas?utm_source=github&utm_medium=referral&utm_campaign=mitang_short_drama&utm_content=cast_to_tv_guide)，选好想看的短剧后，再按设备支持的方式投屏。
